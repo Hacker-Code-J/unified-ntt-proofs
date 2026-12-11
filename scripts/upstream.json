@@ -1,0 +1,24 @@
+{
+  "haetae": {
+    "repository": "Hacker-Code-J/kpqc-sig-haetae-jasmin-easycrypt",
+    "commit": "c5313fac7f2d21a3e1f0e8bc2db4b78ec4d094b7",
+    "files": {
+      "haetae-easycrypt/theories/ntt/Montgomery.ec": "f0f5be2fd59f67c5018189e1a4a842a0dd769380b88ea607d56e8ca115da8387"
+    }
+  },
+  "formosa": {
+    "repository": "formosa-crypto/formosa-libjade",
+    "commit": "475b87434506280fdfa1a1ba5da0af3787e00579",
+    "files": {
+      "proof/eclib/Montgomery.ec": "b368ab1f72ed72060ce950cc1731cdd16479c7bae9a2ffade66a258498362ad3",
+      "proof/eclib/barrett_mlkem_general.ec": "a37df7e11d39c78a9bfa60405a8f8393c01a30b012168c9fe15ec12360fa1c27",
+      "proof/eclib/W16extra.ec": "b3c603a6308d0922216a669a08e427ed74a35033a316c6f58ce16e8cc20adde6",
+      "code/jasmin/768/ref/params.jinc": "a0a635660cae11d26aa7e980ab4f2611027e856fdb98c7ff7cdf0ffc2f6004ba",
+      "code/jasmin/common/ref/mlkem_keccak_ref.jinc": "1d05719281b9519acbdd2019a0b5968b3c6378fb2e44a1c4eb17519290383627",
+      "code/jasmin/common/ref/params.jinc": "97c27cf0592ca225bbe02d16581facd8530bb22bcc0f0704745130084332ccbd",
+      "code/jasmin/common/ref/poly.jinc": "8de79c0c4d18b53fe5e3f71c73bcf58a8fc93ced20c711849d59230a54b22ac9",
+      "code/jasmin/common/ref/reduce.jinc": "c78e9ddb9bc35a8a0f2971583c01be88754dc2aaf36079af711bc4dc17661937",
+      "code/jasmin/common/ref/zetas.jinc": "4e384d98d3f5e9c9d165e7875e2ec018156c8b6efcfdc6186e3632ec909a1e6c"
+    }
+  }
+}

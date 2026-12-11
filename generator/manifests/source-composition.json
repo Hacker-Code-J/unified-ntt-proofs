@@ -1,0 +1,20 @@
+{
+  "generated_sha256": {
+    "SourceComposition_HAETAE.ec": "ff46fe871de7c848fa1fa603d84c6b2a0a4e81d0a5aae40da365be6bd9106b59",
+    "SourceComposition_HAETAE.plan.json": "5d38de2a211b33164a3039c783fdde1425878e9b7f3697ea9424ce27d35005ac",
+    "SourceComposition_MLDSA.ec": "413df7c17a7dfde30bb367e6653980d591abe13d6696ca6097c21977ba15c73f",
+    "SourceComposition_MLDSA.plan.json": "0123181cc12bd998ab9c17446349570e5813481410a1637991b1c133f7bdcec6",
+    "SourceComposition_MLKEM.ec": "c0a3065fca9dcf5dc64536933f9e5c780536d6c760688426ce589b4b9d1296dc",
+    "SourceComposition_MLKEM.plan.json": "811616f47b3673d6bfdd77cd537a29639283270a31d440e2e2bae1c6966a92dd",
+    "SourceComposition_NTRU768.ec": "36d7fbfac018a2c4725f3ba641f76d5f844947e07a7511cd1bf52822b226c6b4",
+    "SourceComposition_NTRU768.plan.json": "8f60442618d46caf9909c428fc7e22372bb68e218b030611f45d042a65aa1e1e"
+  },
+  "main_inventory": [
+    "SourceComposition_HAETAE.ec",
+    "SourceComposition_MLDSA.ec",
+    "SourceComposition_MLKEM.ec",
+    "SourceComposition_NTRU768.ec"
+  ],
+  "schema_version": 1,
+  "scope": "fresh staged source semantics and full child-root agreement"
+}

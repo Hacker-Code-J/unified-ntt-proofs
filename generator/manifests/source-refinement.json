@@ -1,0 +1,190 @@
+{
+  "cases": [
+    {
+      "coordinate_probe": {
+        "file": "SourceRefinement_HAETAELeaves0_32.ec",
+        "lemma": "leaf_0_refinement",
+        "new": "SourceRefinement_HAETAEAdapter.observe out (1+r)",
+        "old": "SourceRefinement_HAETAEAdapter.observe out (0+r)"
+      },
+      "final_theorem": "actual_source_reference_total",
+      "final_theory": "SourceRefinement_HAETAE",
+      "label": "HAETAE",
+      "main_inventory": [
+        "SourceRefinement_HAETAEAdapter.ec",
+        "SourceRefinement_HAETAELeaves0_32.ec",
+        "SourceRefinement_HAETAELeaves32_64.ec",
+        "SourceRefinement_HAETAELeaves64_96.ec",
+        "SourceRefinement_HAETAELeaves96_128.ec",
+        "SourceRefinement_HAETAELeaves128_160.ec",
+        "SourceRefinement_HAETAELeaves160_192.ec",
+        "SourceRefinement_HAETAELeaves192_224.ec",
+        "SourceRefinement_HAETAELeaves224_256.ec",
+        "SourceRefinement_HAETAE.ec"
+      ],
+      "normalization_probe": null,
+      "quotient_theorem": "actual_source_remainder_total",
+      "stride_probe": null
+    },
+    {
+      "coordinate_probe": {
+        "file": "SourceRefinement_MLDSALeaves0_32.ec",
+        "lemma": "leaf_0_refinement",
+        "new": "SourceRefinement_MLDSAAdapter.observe out (1+r)",
+        "old": "SourceRefinement_MLDSAAdapter.observe out (0+r)"
+      },
+      "final_theorem": "actual_source_reference_total",
+      "final_theory": "SourceRefinement_MLDSA",
+      "label": "MLDSA",
+      "main_inventory": [
+        "SourceRefinement_MLDSAAdapter.ec",
+        "SourceRefinement_MLDSALeaves0_32.ec",
+        "SourceRefinement_MLDSALeaves32_64.ec",
+        "SourceRefinement_MLDSALeaves64_96.ec",
+        "SourceRefinement_MLDSALeaves96_128.ec",
+        "SourceRefinement_MLDSALeaves128_160.ec",
+        "SourceRefinement_MLDSALeaves160_192.ec",
+        "SourceRefinement_MLDSALeaves192_224.ec",
+        "SourceRefinement_MLDSALeaves224_256.ec",
+        "SourceRefinement_MLDSA.ec"
+      ],
+      "normalization_probe": null,
+      "quotient_theorem": "actual_source_remainder_total",
+      "stride_probe": null
+    },
+    {
+      "coordinate_probe": {
+        "file": "SourceRefinement_MLKEMLeaves0_32.ec",
+        "lemma": "leaf_0_refinement",
+        "new": "SourceRefinement_MLKEMAdapter.observe out (2+r)",
+        "old": "SourceRefinement_MLKEMAdapter.observe out (0+r)"
+      },
+      "final_theorem": "actual_source_reference_total",
+      "final_theory": "SourceRefinement_MLKEM",
+      "label": "MLKEM",
+      "main_inventory": [
+        "SourceRefinement_MLKEMAdapter.ec",
+        "SourceRefinement_MLKEMLeaves0_32.ec",
+        "SourceRefinement_MLKEMLeaves32_64.ec",
+        "SourceRefinement_MLKEMLeaves64_96.ec",
+        "SourceRefinement_MLKEMLeaves96_128.ec",
+        "SourceRefinement_MLKEM.ec"
+      ],
+      "normalization_probe": {
+        "file": "SourceRefinement_MLKEMAdapter.ec",
+        "lemma": "final_output_congr",
+        "new": "observe (nth witness trace 6) j",
+        "old": "observe (nth witness trace 7) j"
+      },
+      "quotient_theorem": "actual_source_remainder_total",
+      "stride_probe": {
+        "file": "SourceRefinement_MLKEMLeaves0_32.ec",
+        "lemma": "leaf_1_refinement",
+        "new": "SourceRefinement_MLKEMAdapter.observe out (1+r)",
+        "old": "SourceRefinement_MLKEMAdapter.observe out (2+r)"
+      }
+    },
+    {
+      "coordinate_probe": {
+        "file": "SourceRefinement_NTRU768Leaves0_32.ec",
+        "lemma": "leaf_0_refinement",
+        "new": "SourceRefinement_NTRU768Adapter.observe out (4+r)",
+        "old": "SourceRefinement_NTRU768Adapter.observe out (0+r)"
+      },
+      "final_theorem": "actual_source_reference_total",
+      "final_theory": "SourceRefinement_NTRU768",
+      "label": "NTRU768",
+      "main_inventory": [
+        "SourceRefinement_NTRU768Adapter.ec",
+        "SourceRefinement_NTRU768Leaves0_32.ec",
+        "SourceRefinement_NTRU768Leaves32_64.ec",
+        "SourceRefinement_NTRU768Leaves64_96.ec",
+        "SourceRefinement_NTRU768Leaves96_128.ec",
+        "SourceRefinement_NTRU768Leaves128_160.ec",
+        "SourceRefinement_NTRU768Leaves160_192.ec",
+        "SourceRefinement_NTRU768.ec"
+      ],
+      "normalization_probe": null,
+      "quotient_theorem": "actual_source_remainder_total",
+      "stride_probe": {
+        "file": "SourceRefinement_NTRU768Leaves0_32.ec",
+        "lemma": "leaf_1_refinement",
+        "new": "SourceRefinement_NTRU768Adapter.observe out (1+r)",
+        "old": "SourceRefinement_NTRU768Adapter.observe out (4+r)"
+      }
+    }
+  ],
+  "generated_sha256": {
+    "SourceRefinement_HAETAE.ec": "d6afa4195cb4fadd96225a928fdb1a99e019b2289943180d41e81d758cbf4374",
+    "SourceRefinement_HAETAEAdapter.ec": "d4bc47ddc6aa990badf3f9278dde4d4fd1be86551a15f8330c7dc65eb11c947f",
+    "SourceRefinement_HAETAELeaves0_32.ec": "44b883babb0a9dac78a7e55c4c2a30c8255739e91acfa28e425b06c3e6f4bf2b",
+    "SourceRefinement_HAETAELeaves128_160.ec": "e98d293a6d8a65325dd317cbbf817efb16565bca4b55c961171649abd0b3ddf4",
+    "SourceRefinement_HAETAELeaves160_192.ec": "a48a9f5c542302e7341b2798c6c9e0f3e65418c5bd25c2e1db36b9946068ff6f",
+    "SourceRefinement_HAETAELeaves192_224.ec": "806c04106ab14ce8857321c1a2a8fc3474a798d13a1fdedcb9d24da9032dd93c",
+    "SourceRefinement_HAETAELeaves224_256.ec": "2c117caa5dc2de0579bfde4804f5e0de75e571f5a8e756e304213c650a78992b",
+    "SourceRefinement_HAETAELeaves32_64.ec": "852ab0d0f215103cb65380cce4c2db3a4d2bde2029598bf331e630d1c328d896",
+    "SourceRefinement_HAETAELeaves64_96.ec": "20333ac5769edaebb185e88f44316f1f6f9f0219b5c23f84c7323f031d872867",
+    "SourceRefinement_HAETAELeaves96_128.ec": "6691195d86e32ccfee24d67c67ed8f4895fb8a6794422ac268578b2a8c795750",
+    "SourceRefinement_MLDSA.ec": "8158613e39e656045a8d60abd116c4e4268993eeb2631bcadc56bb93717c2c35",
+    "SourceRefinement_MLDSAAdapter.ec": "0e64b90257ccfdc02990441ef69cf15adf7505c444d8769a40e488fd4447e8d2",
+    "SourceRefinement_MLDSALeaves0_32.ec": "3b0b6a1ad1773f0dd7b62e7658801c8e627146fe927cd1f4a88025f35dcf54ae",
+    "SourceRefinement_MLDSALeaves128_160.ec": "b22f8856531165e6cc139b58e880c1dc991f3d7a2b9fa785e73571d4c6b37f98",
+    "SourceRefinement_MLDSALeaves160_192.ec": "0cd00e2db908edd8c7266b3530d9f0a838b6c20aa1cf00b9253eb704dc03d87a",
+    "SourceRefinement_MLDSALeaves192_224.ec": "4e596928122a159a151618996749bb9f885339ed090c761d6eed19504b674e57",
+    "SourceRefinement_MLDSALeaves224_256.ec": "7c8def5bfdd5705b6974d60d02364f9dd13773d9fc12348f0ab15fccf4a5a226",
+    "SourceRefinement_MLDSALeaves32_64.ec": "df068f4f4d1ee186316f2888ca59fb1f5195dbb0e89e791170bb178f08ad1e89",
+    "SourceRefinement_MLDSALeaves64_96.ec": "7afb8300a5a0b1f96148514d9a2015b74f5240ce9887d9047ee71beec849072c",
+    "SourceRefinement_MLDSALeaves96_128.ec": "3a5ed76c13508c76e7b67f43b44d80d3b40a118e73b19c798694ed6cab206d76",
+    "SourceRefinement_MLKEM.ec": "3f5bf31a3cb24094cf6dd75cc534a111a8534664e49a933f346bbcf56fe37da7",
+    "SourceRefinement_MLKEMAdapter.ec": "4ca63a7eac0a97bba3a4a76e4e213ac2ee63f5fa543a000378df6cb4addb769a",
+    "SourceRefinement_MLKEMLeaves0_32.ec": "5bada4e11bb89b6550a319057e48312997d9584c6a3cf0617bc3e5434e62d325",
+    "SourceRefinement_MLKEMLeaves32_64.ec": "63104b35e4e6eded452279df190ba379402d82ba9464f76cecfad6595e2cd171",
+    "SourceRefinement_MLKEMLeaves64_96.ec": "2d14761afb37b3281b652ac9df3a1ebcb11c41a19a391797936e2bc62d5c7c2e",
+    "SourceRefinement_MLKEMLeaves96_128.ec": "06990110224b19a43df7027ca2bfe1b3280da1aad0b74350abd58cf6b355f34f",
+    "SourceRefinement_NTRU768.ec": "2e7b846286f0bf6f1fa562babe4ee3f5ea7c8f81493ce8c45cba993bdf3c8b13",
+    "SourceRefinement_NTRU768Adapter.ec": "dd75f1a6cf0bce3d02b2702cf516129bb760ce6d746c809eccd42c8b6b12f38a",
+    "SourceRefinement_NTRU768Leaves0_32.ec": "5464e1e9ef1673063e6d7127b52ea4b550be9ff3dd15a279450b09762a923750",
+    "SourceRefinement_NTRU768Leaves128_160.ec": "b874d7ddb2d5c62d985779a1bcd72928e59be95b3e65c23b6dce30cd828da2b7",
+    "SourceRefinement_NTRU768Leaves160_192.ec": "849162adca2b3dd633ba93b03f1dd32e88ef906966c69774615a62c983838001",
+    "SourceRefinement_NTRU768Leaves32_64.ec": "414b2ecdb5afd8ebd3194950e95d782de66a64b3cb7a41db968cf41ec142fa01",
+    "SourceRefinement_NTRU768Leaves64_96.ec": "1dc00aad1b3675c5a23b041d4294887e7f715fc6c146ececcbeb8c14be564bf9",
+    "SourceRefinement_NTRU768Leaves96_128.ec": "fc30ddef012a28e8baa7878ea04b85ab49b6ebd196ef4995b5a53859cc08378f"
+  },
+  "main_inventory": [
+    "SourceRefinement_HAETAE.ec",
+    "SourceRefinement_HAETAEAdapter.ec",
+    "SourceRefinement_HAETAELeaves0_32.ec",
+    "SourceRefinement_HAETAELeaves128_160.ec",
+    "SourceRefinement_HAETAELeaves160_192.ec",
+    "SourceRefinement_HAETAELeaves192_224.ec",
+    "SourceRefinement_HAETAELeaves224_256.ec",
+    "SourceRefinement_HAETAELeaves32_64.ec",
+    "SourceRefinement_HAETAELeaves64_96.ec",
+    "SourceRefinement_HAETAELeaves96_128.ec",
+    "SourceRefinement_MLDSA.ec",
+    "SourceRefinement_MLDSAAdapter.ec",
+    "SourceRefinement_MLDSALeaves0_32.ec",
+    "SourceRefinement_MLDSALeaves128_160.ec",
+    "SourceRefinement_MLDSALeaves160_192.ec",
+    "SourceRefinement_MLDSALeaves192_224.ec",
+    "SourceRefinement_MLDSALeaves224_256.ec",
+    "SourceRefinement_MLDSALeaves32_64.ec",
+    "SourceRefinement_MLDSALeaves64_96.ec",
+    "SourceRefinement_MLDSALeaves96_128.ec",
+    "SourceRefinement_MLKEM.ec",
+    "SourceRefinement_MLKEMAdapter.ec",
+    "SourceRefinement_MLKEMLeaves0_32.ec",
+    "SourceRefinement_MLKEMLeaves32_64.ec",
+    "SourceRefinement_MLKEMLeaves64_96.ec",
+    "SourceRefinement_MLKEMLeaves96_128.ec",
+    "SourceRefinement_NTRU768.ec",
+    "SourceRefinement_NTRU768Adapter.ec",
+    "SourceRefinement_NTRU768Leaves0_32.ec",
+    "SourceRefinement_NTRU768Leaves128_160.ec",
+    "SourceRefinement_NTRU768Leaves160_192.ec",
+    "SourceRefinement_NTRU768Leaves32_64.ec",
+    "SourceRefinement_NTRU768Leaves64_96.ec",
+    "SourceRefinement_NTRU768Leaves96_128.ec"
+  ],
+  "schema_version": 1
+}

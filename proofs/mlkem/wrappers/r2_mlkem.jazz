@@ -1,0 +1,13 @@
+/* M20 R2 thin export wrapper (adapter). Imported formosa-mlkem ref bytes are
+   unchanged (same pinned snapshot as M10: inputs/mlkem-ref). */
+from MLKEM require "code/jasmin/768/ref/params.jinc"
+from MLKEM require "code/jasmin/common/ref/poly.jinc"
+
+export fn r2_ntt(reg mut ptr u16[256] rp) -> reg ptr u16[256]
+{ rp = _poly_ntt(rp); return rp; }
+
+export fn r2_invntt(reg mut ptr u16[256] rp) -> reg ptr u16[256]
+{ rp = _poly_invntt(rp); return rp; }
+
+export fn r2_basemul(reg mut ptr u16[256] rp, reg const ptr u16[256] ap bp) -> reg ptr u16[256]
+{ rp = _poly_basemul(rp, ap, bp); return rp; }

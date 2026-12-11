@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "label": "HAETAE",
+      "profile": "HAETAE",
+      "adapter": {
+        "kind": "int_counter_width",
+        "buffer_model": "BArray1024",
+        "buffer_kind": "bytes",
+        "word_bits": 32,
+        "q": 64513,
+        "n": 256,
+        "instance_stem": "HAETAEFullInstances",
+        "root_namespace": "HAETAELayer",
+        "metadata_path": "haetae_full_layers.json",
+        "metadata_sha256": "c646046e10e1af363fa8fee4b25d70b241d9972f55df9a1c35947e6dd7ce0f75",
+        "view": "HAETAEFullView",
+        "source_theory": "HAETAEFullSource",
+        "source_procedure": "HpolyTarget.M._poly_ntt",
+        "source_argument": "rp",
+        "source_equivalence": "factor_actual_ntt_full",
+        "counter_origin": 0,
+        "normalization": null
+      }
+    },
+    {
+      "label": "MLDSA",
+      "profile": "MLDSA",
+      "adapter": {
+        "kind": "word_counter_layer",
+        "buffer_model": "BArray1024",
+        "buffer_kind": "bytes",
+        "word_bits": 32,
+        "q": 8380417,
+        "n": 256,
+        "instance_stem": "MLDSAFullInstances",
+        "root_namespace": "MLDSALayer",
+        "metadata_path": "mldsa_layers.json",
+        "metadata_sha256": "ecd0771869a2e5f73bb804ed22ab1af28a7fcda9765d3faca3ca36f1f483f18c",
+        "view": "MLDSAFullView",
+        "source_theory": "MLDSAFullSource",
+        "source_procedure": "MLDSARefTarget.M.mldsa_ref_ntt",
+        "source_argument": "polynomial",
+        "source_equivalence": "actual_export_full_equiv",
+        "counter_origin": -1,
+        "normalization": null
+      }
+    },
+    {
+      "label": "MLKEM",
+      "profile": "MLKEM",
+      "adapter": {
+        "kind": "int_counter_width",
+        "buffer_model": "BArray512",
+        "buffer_kind": "bytes",
+        "word_bits": 16,
+        "q": 3329,
+        "n": 256,
+        "instance_stem": "MLKEMFullInstances",
+        "root_namespace": "MLKEMLayer",
+        "metadata_path": "mlkem_layers.json",
+        "metadata_sha256": "977b94c9e84a66aed9e98b67db885153c28ee50a8b75a033f42b39b4512aaff2",
+        "view": "MLKEMFullView",
+        "source_theory": "MLKEMFullSource",
+        "source_procedure": "MLKEMRefTarget.M.mlkem_ref_ntt",
+        "source_argument": "polynomial",
+        "source_equivalence": "actual_export_full_equiv",
+        "counter_origin": 0,
+        "normalization": {
+          "kind": "coefficient_reduce",
+          "module": "MLKEMFinalReduce"
+        }
+      }
+    },
+    {
+      "label": "NTRU768",
+      "profile": "NTRU768",
+      "adapter": {
+        "kind": "plain_staged_calls",
+        "buffer_model": "Array768",
+        "buffer_kind": "word_array",
+        "word_bits": 16,
+        "q": 3457,
+        "n": 768,
+        "metadata_path": "ntru-mixed-roots.json",
+        "metadata_sha256": "f3da6952c1b5ff335405336d1cc6c311436c5d127d832f082e5cb870b49a8338",
+        "view": "NTRUMixedFullView",
+        "source_theory": "NTRUMixedFullSource",
+        "source_procedure": "NTRUPlus768NTT.M.jade_ntruplus_ntruplus768_amd64_ref_ntt",
+        "source_argument": "ap",
+        "source_equivalence": "actual_ntt_full_equiv",
+        "separate_input": true,
+        "stages": [
+          {
+            "kind": "initial_prefix",
+            "namespace": "NTRUPlus768GeneratedStage1",
+            "procedure": "NTRUPlus768NTTStage1.M.jade_ntruplus_ntruplus768_amd64_ref_ntt_stage1",
+            "relation": "generated_prefix",
+            "input_bound": "NTRUPlus768NTTStage1Algebra.input_qrange",
+            "output_bound": "NTRUPlus768NTTRadix3Algebra.stage1_output_shape",
+            "proof_kind": "functional",
+            "correctness": "NTRUPlus768GeneratedStage1.generated_stage1_functional",
+            "lossless": "NTRUPlus768NTTStage1Proof.ntt_stage1_lossless",
+            "input_conversion": null,
+            "output_conversion": "NTRUMixedContracts.stage1_shape"
+          },
+          {
+            "kind": "ternary_relation",
+            "namespace": "NTRUMixedRadix3",
+            "procedure": "NTRUPlus768NTTRadix3.M.jade_ntruplus_ntruplus768_amd64_ref_ntt_radix3",
+            "relation": "generated_radix3_relation",
+            "input_bound": "NTRUPlus768NTTRadix3Algebra.stage1_output_shape",
+            "output_bound": "NTRUPlus768NTTRadix2_64Algebra.radix3_output_shape",
+            "proof_kind": "total",
+            "correctness": "NTRUMixedRadix3.generated_radix3_total",
+            "lossless": "NTRUPlus768NTTRadix3Proof.ntt_radix3_lossless",
+            "input_conversion": null,
+            "output_conversion": "NTRUMixedContracts.radix3_shape"
+          },
+          {
+            "kind": "binary_relation",
+            "namespace": "NTRUPlus768GeneratedRadix2_64",
+            "procedure": "NTRUPlus768NTTRadix2_64.M.jade_ntruplus_ntruplus768_amd64_ref_ntt_radix2_64",
+            "relation": "generated_stage",
+            "input_bound": "NTRUPlus768NTTRadix2_64Algebra.radix3_output_shape",
+            "output_bound": "NTRUMixedContracts.centered",
+            "proof_kind": "functional",
+            "correctness": "NTRUPlus768GeneratedRadix2_64.generated_stage_functional",
+            "lossless": "NTRUPlus768GeneratedRadix2_64.generated_stage_lossless",
+            "input_conversion": null,
+            "output_conversion": "NTRUMixedContracts.stage64_centered"
+          },
+          {
+            "kind": "binary_relation",
+            "namespace": "NTRUPlus768GeneratedRadix2_32",
+            "procedure": "NTRUPlus768NTTRadix2_32.M.jade_ntruplus_ntruplus768_amd64_ref_ntt_radix2_32",
+            "relation": "generated_stage",
+            "input_bound": "NTRUMixedContracts.centered",
+            "output_bound": "NTRUMixedContracts.centered",
+            "proof_kind": "functional",
+            "correctness": "NTRUPlus768GeneratedRadix2_32.generated_stage_functional",
+            "lossless": "NTRUPlus768GeneratedRadix2_32.generated_stage_lossless",
+            "input_conversion": "NTRUMixedContracts.centered_to_step32",
+            "output_conversion": "NTRUMixedContracts.stage32_centered"
+          },
+          {
+            "kind": "binary_relation",
+            "namespace": "NTRUPlus768GeneratedRadix2_16",
+            "procedure": "NTRUPlus768NTTRadix2_16.M.jade_ntruplus_ntruplus768_amd64_ref_ntt_radix2_16",
+            "relation": "generated_stage",
+            "input_bound": "NTRUMixedContracts.centered",
+            "output_bound": "NTRUMixedContracts.centered",
+            "proof_kind": "functional",
+            "correctness": "NTRUPlus768GeneratedRadix2_16.generated_stage_functional",
+            "lossless": "NTRUPlus768GeneratedRadix2_16.generated_stage_lossless",
+            "input_conversion": "NTRUMixedContracts.centered_to_step16",
+            "output_conversion": "NTRUMixedContracts.stage16_centered"
+          },
+          {
+            "kind": "binary_relation",
+            "namespace": "NTRUMixedRadix2_8",
+            "procedure": "NTRUPlus768NTTRadix2_8.M.jade_ntruplus_ntruplus768_amd64_ref_ntt_radix2_8",
+            "relation": "generated_stage",
+            "input_bound": "NTRUMixedContracts.centered",
+            "output_bound": "NTRUMixedContracts.centered",
+            "proof_kind": "functional",
+            "correctness": "NTRUMixedRadix2_8.generated_stage_functional",
+            "lossless": "NTRUMixedRadix2_8.generated_stage_lossless",
+            "input_conversion": "NTRUMixedContracts.centered_to_step8",
+            "output_conversion": "NTRUMixedContracts.stage8_centered"
+          },
+          {
+            "kind": "binary_relation",
+            "namespace": "NTRUMixedRadix2_4",
+            "procedure": "NTRUPlus768NTTRadix2_4.M.jade_ntruplus_ntruplus768_amd64_ref_ntt_radix2_4",
+            "relation": "generated_stage",
+            "input_bound": "NTRUMixedContracts.centered",
+            "output_bound": "NTRUMixedContracts.centered",
+            "proof_kind": "functional",
+            "correctness": "NTRUMixedRadix2_4.generated_stage_functional",
+            "lossless": "NTRUMixedRadix2_4.generated_stage_lossless",
+            "input_conversion": "NTRUMixedContracts.centered_to_step4",
+            "output_conversion": "NTRUMixedContracts.stage4_centered"
+          }
+        ]
+      }
+    }
+  ]
+}

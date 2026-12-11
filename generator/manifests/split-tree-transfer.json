@@ -1,0 +1,52 @@
+{
+  "generated_sha256": {
+    "SplitTree_TRANSFER_CUBIC54.ir.json": "5eea12aa42a11bbba0bd5b6e50a2884f9e6e629ffa571932447cb68d14f2f654",
+    "SplitTree_TRANSFER_CUBIC54Data.ec": "8e4c16f06670817bd8f1813b537e32404979d40caeecb0d229493b411dc0a84a",
+    "SplitTree_TRANSFER_CUBIC54Factors0_13.ec": "1f197990d8ec6918ddc8be8b36de7f7cd72d427d4bbf89cb7de2560b72f968ad",
+    "SplitTree_TRANSFER_CUBIC54Paths0_18.ec": "d5ff450914576b6e8ff6d41b7bd229b6709864282977f132c4dd927477bc60d6",
+    "SplitTree_TRANSFER_CUBIC54Product.ec": "cf05b11dc377a0d5a22e093226de8a93a8a32a31674b42198b8f7346d376dcd5",
+    "SplitTree_TRANSFER_CUBIC54Reference.ec": "2c02bd9dd019c66d30dd70ba71c8f51d234f72924c1e0cece4624244371da5d2"
+  },
+  "main_inventory": [
+    "SplitTree_TRANSFER_CUBIC54Data.ec",
+    "SplitTree_TRANSFER_CUBIC54Factors0_13.ec",
+    "SplitTree_TRANSFER_CUBIC54Paths0_18.ec",
+    "SplitTree_TRANSFER_CUBIC54Product.ec",
+    "SplitTree_TRANSFER_CUBIC54Reference.ec"
+  ],
+  "profiles": [
+    {
+      "data": "SplitTree_TRANSFER_CUBIC54Data.ec",
+      "edges": 30,
+      "factor_certificates": 13,
+      "identifier": "SplitTree_TRANSFER_CUBIC54",
+      "ir": "SplitTree_TRANSFER_CUBIC54.ir.json",
+      "leaf_degree": 3,
+      "leaves": 18,
+      "levels": 4,
+      "main_inventory": [
+        "SplitTree_TRANSFER_CUBIC54Data.ec",
+        "SplitTree_TRANSFER_CUBIC54Factors0_13.ec",
+        "SplitTree_TRANSFER_CUBIC54Paths0_18.ec",
+        "SplitTree_TRANSFER_CUBIC54Product.ec",
+        "SplitTree_TRANSFER_CUBIC54Reference.ec"
+      ],
+      "name": "TRANSFER_CUBIC54",
+      "nodes": 31,
+      "path_certificates": 18,
+      "product": "SplitTree_TRANSFER_CUBIC54Product.ec",
+      "reference": "SplitTree_TRANSFER_CUBIC54Reference.ec"
+    }
+  ],
+  "schema_version": 1,
+  "scope": "algebraic split-tree reference; no native source equivalence or CRT claim",
+  "source_sha256": {
+    "generate_split_tree.py": "2f476214e06d856a3f1960749711380e60b349188f1373a2e5d7489404023a22",
+    "split_tree_ir.py": "fca7aa59e0215792c5391ca344d82ca14c6c5fdba940e8d2aa342ec7b5c45571",
+    "theories/PolynomialBlock.ec": "19c0af7c1daddccd8388bcdfa692bbd5e41bc0f23992f0e1bd9cdbb809cbdb52",
+    "theories/QuadraticRemainder.ec": "9c1e7578f831598c4cbe0081247e81b7df07bf4f8940dbc5d217750d3e9a235c",
+    "theories/SplitTreeFactors.ec": "8b83e412f2bc482d5c5ec9792fc714fcc9eed3792494d46ad03daa4c98e98608",
+    "theories/SplitTreeSemantics.ec": "da8476343aa8403e0af7886e985fe605d3276c7838bd8c2610b2dcf556f55340",
+    "theories/StridedRemainder.ec": "34ff8ddafaf8f1f9c85cb74646feccc0bbf0ef41d00bd42c71761d8bf7e9d67c"
+  }
+}

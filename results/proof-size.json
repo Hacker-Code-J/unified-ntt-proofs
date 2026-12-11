@@ -1,0 +1,67 @@
+{
+ "HAETAE": {
+  "core": 1013,
+  "extension": 0,
+  "lib": 819,
+  "hand": 2353,
+  "gen": 14421,
+  "core_files": 6,
+  "core_lemmas_defined": 56,
+  "core_lemmas_used": 13,
+  "core_applications": 36,
+  "layers_each_way": 8,
+  "closure_files": 62
+ },
+ "ML-KEM": {
+  "core": 1157,
+  "extension": 198,
+  "lib": 391,
+  "hand": 2695,
+  "gen": 8139,
+  "core_files": 7,
+  "core_lemmas_defined": 68,
+  "core_lemmas_used": 19,
+  "core_applications": 71,
+  "layers_each_way": 7,
+  "closure_files": 59
+ },
+ "NTRU+768": {
+  "core": 1317,
+  "extension": 291,
+  "lib": 1569,
+  "hand": 10605,
+  "gen": 20381,
+  "core_files": 8,
+  "core_lemmas_defined": 85,
+  "core_lemmas_used": 21,
+  "core_applications": 68,
+  "layers_each_way": 7,
+  "closure_files": 90
+ },
+ "NTRU+864": {
+  "core": 1007,
+  "extension": 161,
+  "lib": 4487,
+  "hand": 3192,
+  "gen": 5179,
+  "core_files": 6,
+  "core_lemmas_defined": 70,
+  "core_lemmas_used": 20,
+  "core_applications": 139,
+  "layers_each_way": 7,
+  "closure_files": 80
+ },
+ "NTRU+1152": {
+  "core": 1007,
+  "extension": 160,
+  "lib": 4487,
+  "hand": 2730,
+  "gen": 4335,
+  "core_files": 6,
+  "core_lemmas_defined": 70,
+  "core_lemmas_used": 20,
+  "core_applications": 140,
+  "layers_each_way": 7,
+  "closure_files": 68
+ }
+}

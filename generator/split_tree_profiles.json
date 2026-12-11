@@ -1,0 +1,46 @@
+[
+  {
+    "schema_version": 1,
+    "name": "HAETAE",
+    "q": 64513,
+    "n": 256,
+    "leaf_degree": 1,
+    "generator": 426,
+    "order": 512,
+    "root_kind": "negacyclic",
+    "radices": [2, 2, 2, 2, 2, 2, 2, 2]
+  },
+  {
+    "schema_version": 1,
+    "name": "MLDSA",
+    "q": 8380417,
+    "n": 256,
+    "leaf_degree": 1,
+    "generator": 1753,
+    "order": 512,
+    "root_kind": "negacyclic",
+    "radices": [2, 2, 2, 2, 2, 2, 2, 2]
+  },
+  {
+    "schema_version": 1,
+    "name": "MLKEM",
+    "q": 3329,
+    "n": 256,
+    "leaf_degree": 2,
+    "generator": 17,
+    "order": 256,
+    "root_kind": "negacyclic",
+    "radices": [2, 2, 2, 2, 2, 2, 2]
+  },
+  {
+    "schema_version": 1,
+    "name": "NTRU768",
+    "q": 3457,
+    "n": 768,
+    "leaf_degree": 4,
+    "generator": 22,
+    "order": 576,
+    "root_kind": "trinomial",
+    "radices": [2, 3, 2, 2, 2, 2, 2]
+  }
+]

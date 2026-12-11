@@ -1,0 +1,17 @@
+[
+  {
+    "schema_version": 1,
+    "name": "TRANSFER_CUBIC54",
+    "q": 109,
+    "n": 54,
+    "leaf_degree": 3,
+    "generator": 2,
+    "order": 36,
+    "root_kind": "negacyclic",
+    "radices": [
+      3,
+      3,
+      2
+    ]
+  }
+]

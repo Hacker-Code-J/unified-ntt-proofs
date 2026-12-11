@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "composition_cases_sha256": "871eeeed1de75423b20bb477faf5b88b780de956d2f9fc2724c1aa9f273414e3",
+  "chunk_size": 32,
+  "cases": [
+    {
+      "label": "HAETAE",
+      "composition_label": "HAETAE",
+      "reference_stem": "SplitTree_HAETAE",
+      "adapter_kind": "byte_binary",
+      "observe": "HAETAELayer.observe",
+      "external_adapter": null
+    },
+    {
+      "label": "MLDSA",
+      "composition_label": "MLDSA",
+      "reference_stem": "SplitTree_MLDSA",
+      "adapter_kind": "byte_binary",
+      "observe": "MLDSALayer.observe",
+      "external_adapter": null
+    },
+    {
+      "label": "MLKEM",
+      "composition_label": "MLKEM",
+      "reference_stem": "SplitTree_MLKEM",
+      "adapter_kind": "byte_binary",
+      "observe": "MLKEMLayer.observe",
+      "external_adapter": null
+    },
+    {
+      "label": "NTRU768",
+      "composition_label": "NTRU768",
+      "reference_stem": "SplitTree_NTRU768",
+      "adapter_kind": "external_word",
+      "observe": "SourceTreeNTRU.observe",
+      "external_adapter": "SourceTreeNTRU"
+    }
+  ]
+}

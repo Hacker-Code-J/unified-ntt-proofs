@@ -1,0 +1,16 @@
+/* Verification harness: the imported implementation is unchanged. */
+require "common/constants.jinc"
+require "common/arithmetic/ntt.jinc"
+
+export fn mldsa_ref_ntt(reg ptr u32[256] polynomial) -> reg ptr u32[256]
+{
+    polynomial = polynomial::ntt(polynomial);
+    return polynomial;
+}
+
+export fn mldsa_ref_montgomery_reduce(reg u64 a) -> reg u32
+{
+    reg u32 result;
+    result = __montgomery_reduce(a);
+    return result;
+}

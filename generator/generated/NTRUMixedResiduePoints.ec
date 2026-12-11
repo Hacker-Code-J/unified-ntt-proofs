@@ -1,0 +1,1 @@
+../../proofs/ntru768/generated/NTRUMixedResiduePoints.ec

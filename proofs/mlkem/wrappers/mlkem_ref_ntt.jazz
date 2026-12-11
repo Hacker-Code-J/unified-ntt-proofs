@@ -1,0 +1,29 @@
+/* Verification harness: the imported implementation is unchanged. */
+from MLKEM require "code/jasmin/768/ref/params.jinc"
+from MLKEM require "code/jasmin/common/ref/poly.jinc"
+
+export fn mlkem_ref_ntt(reg mut ptr u16[256] polynomial) -> reg ptr u16[256]
+{
+    polynomial = _poly_ntt(polynomial);
+    return polynomial;
+}
+
+export fn mlkem_ref_fqmul(reg u16 a b) -> reg u16
+{
+    reg u16 result;
+    result = __fqmul(a, b);
+    return result;
+}
+
+export fn mlkem_ref_barrett(reg u16 a) -> reg u16
+{
+    reg u16 result;
+    result = __barrett_reduce(a);
+    return result;
+}
+
+export fn mlkem_ref_poly_reduce(reg mut ptr u16[256] polynomial) -> reg ptr u16[256]
+{
+    polynomial = __poly_reduce(polynomial);
+    return polynomial;
+}

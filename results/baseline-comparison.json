@@ -1,0 +1,137 @@
+{
+  "recorded_at": "2026-11-22T18:54:34.882513+00:00",
+  "targets": {
+    "HAETAE": {
+      "baseline": {
+        "label": "kpqc HAETAE: poly NTT/invNTT correctness + pointwise + vector product",
+        "roots": [
+          "NTTCorrectness",
+          "NTTPointwiseCorrectness",
+          "NTTProductCorrectness"
+        ],
+        "closure_files": 47,
+        "hand_loc": 9003,
+        "extracted_loc": 10107,
+        "generated_loc": 276,
+        "effective_global_axioms": [
+          "prime_q (GFq.ec)"
+        ]
+      },
+      "ours": {
+        "label": "ntt-proof-lab M20 R1 HAETAE product (actual procedures)",
+        "roots": [
+          "HAETAEProduct"
+        ],
+        "closure_files": 62,
+        "hand_loc": 4185,
+        "hand_by_group": {
+          "frozen-core": 1013,
+          "inherited": 1761,
+          "r1-new": 1411
+        },
+        "milestone_new_hand_loc": 1411,
+        "generated_loc": 14421,
+        "extracted_loc": 1804,
+        "effective_global_axioms": []
+      },
+      "scope_note": "baseline: poly ntt/invntt to full spec + polyvec pointwise + vector product (wider); ours: single-poly ntt, basemul, invntt product theorem (HAETAE caller shape)"
+    },
+    "ML-KEM-768": {
+      "baseline": {
+        "label": "formosa-mlkem (pinned in kpqc NTRU+ external, 475b8743) ML-KEM-768 ref MLKEM_Poly closure (includes non-NTT poly ops)",
+        "roots": [
+          "MLKEM_Poly"
+        ],
+        "closure_files": 95,
+        "hand_loc": 21766,
+        "extracted_loc": 3215,
+        "generated_loc": 0,
+        "effective_global_axioms": [
+          "prime_q (GFq.ec)",
+          "getvE (Correctness768.ec)",
+          "setvE (Correctness768.ec)",
+          "mapvE (Correctness768.ec)",
+          "zerovE (Correctness768.ec)",
+          "polyvecD (Correctness768.ec)",
+          "getmE (Correctness768.ec)",
+          "setmE (Correctness768.ec)",
+          "mapmE (Correctness768.ec)",
+          "zeromE (Correctness768.ec)",
+          "kyber_terminates (Correctness768.ec)"
+        ],
+        "ntt_only_slice": {
+          "mlkem_poly_slice_lines": "1059-1918",
+          "mlkem_poly_slice_loc": 741,
+          "ntt_library_files": {
+            "NTTAlgebra": 4429,
+            "NTT_Fq": 428,
+            "Fq": 299,
+            "Montgomery": 389,
+            "Fastexp": 66,
+            "Barrett_mlkem_general": 783
+          },
+          "ntt_slice_total_loc": 7135
+        }
+      },
+      "ours": {
+        "label": "ntt-proof-lab M20 R2 ML-KEM-768 ref product (actual procedures)",
+        "roots": [
+          "MLKEMProduct"
+        ],
+        "closure_files": 59,
+        "hand_loc": 4441,
+        "hand_by_group": {
+          "frozen-core": 1157,
+          "r2-extension": 198,
+          "inherited": 1519,
+          "r2-new": 1567
+        },
+        "milestone_new_hand_loc": 1765,
+        "generated_loc": 8139,
+        "extracted_loc": 512,
+        "effective_global_axioms": []
+      },
+      "scope_note": "baseline closure of MLKEM_Poly includes serialization/compression/Keccak/KEM-spec files; NTT-only slice given separately; ours: ntt,ntt,basemul,invntt product"
+    },
+    "NTRU+768": {
+      "baseline": {
+        "label": "kpqc NTRU+768 ref: NTT, invNTT, poly_basemul procedure proofs + spec-level product",
+        "roots": [
+          "NTRUPlus768NTTProof",
+          "NTRUPlus768InvNTTProof",
+          "NTRUPlus768PolyBasemulProof",
+          "NTRUPlus768NTTBasemulInvNTTSemantics"
+        ],
+        "closure_files": 96,
+        "hand_loc": 35300,
+        "extracted_loc": 3956,
+        "generated_loc": 0,
+        "effective_global_axioms": [],
+        "beyond_forward_hand_loc": 30974
+      },
+      "ours": {
+        "label": "ntt-proof-lab M20 R3 NTRU+768 product (r3_ntt, r3_basemul, r3_invntt; actual procedures)",
+        "roots": [
+          "NTRUProduct"
+        ],
+        "closure_files": 90,
+        "hand_loc": 13782,
+        "hand_by_group": {
+          "frozen-core": 1317,
+          "r3-new": 1980,
+          "m11-inherited": 10194,
+          "r3-extension": 291
+        },
+        "milestone_new_hand_loc": 2271,
+        "generated_loc": 20381,
+        "extracted_loc": 4110,
+        "effective_global_axioms": []
+      },
+      "shared_identical_files": {
+        "files": 20,
+        "hand_loc": 3565
+      },
+      "scope_note": "baseline: separate procedure theorems + spec-level product composition; ours: composition over the actual exported procedures. Forward proof is shared (M11 imported from the baseline repo)"
+    }
+  }
+}

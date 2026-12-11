@@ -1,0 +1,2 @@
+# Manifests hash the LF bytes consumed by EasyCrypt and Jasmin.
+* text=auto eol=lf

@@ -1,0 +1,63 @@
+lemma blockWW_functional (ap : BArray1536.t) (b0 : int) (z : W16.t) :
+  0 <= b0 => b0 + 2 * WW <= 768 => block_input ap b0 WW => -3457 < W16.to_sint z < 3457 =>
+  hoare [R3Target.M.inv__Radix2_WW____invntt_radix2_WW_block :
+    rp = ap /\ base = W64.of_int b0 /\ zeta_0 = z ==>
+    Shared.prefix ap res b0 WW WW (- decode z) /\ Shared.block_frame ap res b0 WW].
+proof.
+move=> Hb Hn Hi Hz.
+proc.
+while (b0 <= W64.to_uint i <= b0 + WW /\ stop = W64.of_int (b0 + WW) /\ zeta_0 = z /\
+       Shared.pair_progress ap rp b0 WW (W64.to_uint i - b0) (- decode z)).
++ wp.
+  ecall (radix2_WW_montgomery acc).
+  ecall (radix2_WW_mul_i16 zeta_0 diff).
+  ecall (radix2_WW_barrett sum).
+  wp; skip => /> &hr H0 H1 Hp Hk Hlt.
+  have Hlt' : W64.to_uint i{hr} < b0 + WW.
+  + by move: Hlt; rewrite ultE uint_small 1:/#.
+  have Ei1 : W64.to_uint (i{hr} + W64.of_int 1) = W64.to_uint i{hr} + 1.
+  + by rewrite W64.to_uintD_small uint_small //; smt(W64.to_uint_cmp).
+  have EiW : W64.to_uint (i{hr} + W64.of_int WW) = W64.to_uint i{hr} + WW.
+  + by rewrite W64.to_uintD_small uint_small //; smt(W64.to_uint_cmp).
+  have Hstep := concrete_step ap rp{hr} b0 WW (W64.to_uint i{hr} - b0) z Hb _ Hn Hi Hz _.
+  + smt().
+  + by split.
+  rewrite Ei1 EiW.
+  split; first smt().
+  move: Hstep.
+  rewrite (_ : b0 + (W64.to_uint i{hr} - b0) = W64.to_uint i{hr}) 1:/#.
+  rewrite (_ : b0 + WW + (W64.to_uint i{hr} - b0) = W64.to_uint i{hr} + WW) 1:/#.
+  rewrite /update_pair /inv_lo /inv_hi (_ : W64.to_uint i{hr} + 1 - b0 = W64.to_uint i{hr} - b0 + 1) 1:/#.
+  by case.
+auto => />.
+rewrite uint_small 1:/#.
+split.
++ split; first smt().
+  rewrite (_ : b0 - b0 = 0) 1:/#.
+  exact (Shared.prefix_zero ap ap b0 WW (- decode z)).
+move=> i rp Hexit Hi0 Hi1 Hp Hk.
+have Ei : W64.to_uint i = b0 + WW.
++ by move: Hexit; rewrite ultE uint_small 1:/#; smt().
+move: Hp Hk; rewrite Ei (_ : b0 + WW - b0 = WW) 1:/# => Hp Hk.
+split; first exact Hp.
+move=> j Hj Hfar; apply Hk; smt().
+qed.
+
+lemma blockWW_lossless : islossless R3Target.M.inv__Radix2_WW____invntt_radix2_WW_block.
+proof.
+proc.
+while true (W64.to_uint stop - W64.to_uint i).
++ move=> r; wp.
+  call (_ : true ==> true); first by proc; auto.
+  call (_ : true ==> true); first by proc; auto.
+  call (_ : true ==> true); first by proc; auto.
+  auto => /> &hr Hlt.
+  rewrite ultE in Hlt.
+  have E : W64.to_uint (i{hr} + W64.one) = W64.to_uint i{hr} + 1.
+  + have O : W64.to_uint W64.one = 1 by rewrite (_ : W64.one = W64.of_int 1) // W64.to_uint1.
+    have := W64.to_uintD_small i{hr} W64.one _; first by rewrite O; have := W64.to_uint_cmp stop{hr}; smt().
+    by rewrite O.
+  rewrite E; smt().
+auto => /> &hr i Hv.
+by rewrite ultE; smt().
+qed.
