@@ -18,7 +18,7 @@
         ]
       },
       "ours": {
-        "label": "ntt-proof-lab M20 R1 HAETAE product (actual procedures)",
+        "label": "HAETAE product over the scalar Jasmin exports",
         "roots": [
           "HAETAEProduct"
         ],
@@ -74,7 +74,7 @@
         }
       },
       "ours": {
-        "label": "ntt-proof-lab M20 R2 ML-KEM-768 ref product (actual procedures)",
+        "label": "ML-KEM-768 product over the scalar reference procedures",
         "roots": [
           "MLKEMProduct"
         ],
@@ -110,7 +110,7 @@
         "beyond_forward_hand_loc": 30974
       },
       "ours": {
-        "label": "ntt-proof-lab M20 R3 NTRU+768 product (r3_ntt, r3_basemul, r3_invntt; actual procedures)",
+        "label": "NTRU+768 product over r3_ntt, r3_basemul and r3_invntt",
         "roots": [
           "NTRUProduct"
         ],

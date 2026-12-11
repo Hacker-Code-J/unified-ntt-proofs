@@ -1,8 +1,8 @@
 # Unified NTT proofs
 
-This repository contains the scalar reference-implementation experiments from `ntt-proof-lab` and their standalone replay tools. The study asks which polynomial specifications and proofs can be reused across NTT variants when the ring, radix schedule or leaf degree changes. A split-tree profile drives the certificate generator. Each implementation proof connects those certificates to a specific procedure in an extracted Jasmin model.
+This repository provides EasyCrypt proofs for scalar number-theoretic transforms (NTTs) implemented in Jasmin. It studies which proofs carry over when the polynomial ring, the sequence of radix-2 and radix-3 stages, or the degree of the final factors changes.
 
-The forward generator comes from the lab's split-tree, source-composition and source-refinement experiments (M12–M14). M19 supplies the ML-DSA inverse result. M20 applies a frozen common core to HAETAE, ML-KEM-768 and NTRU+768 products. M21 and M22 test reuse on NTRU+864 and NTRU+1152. The lab records the new algebra, generated proof files and handwritten adapters needed for each product. [Generator](generator/README.md) · [Study results](results/README.md)
+The generator takes a split-tree profile and produces certificates for the factors and their coefficient residues. The implementation proofs connect those residues to the values returned by the scalar procedures. The product proofs for HAETAE, ML-KEM-768 and three NTRU+ parameter sets share algebraic lemmas. The results report the shared, handwritten and generated portions of each proof. [Generator](generator/README.md) · [Proof sizes](results/README.md#proof-sizes)
 
 ## Generate and test the certificates
 
